@@ -1,0 +1,1 @@
+{"id":"2e630cd9-e4b4-45b5-b957-4f8579789f63","name":"Task-taskform.frm","model":{"taskName":"Task","processId":"Polígono","properties":[],"formModelType":"org.kie.workbench.common.forms.jbpm.model.authoring.task.TaskFormModel"},"fields":[],"layoutTemplate":{"version":3,"style":"FLUID","layoutProperties":{},"rows":[]}}
